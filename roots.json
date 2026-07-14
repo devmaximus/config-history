@@ -1,0 +1,14 @@
+{
+  "installs": {
+    "EscapeFromTarkov": {
+      "absolute_root": "D:\\Games\\EscapeFromTarkov",
+      "notes": "Live SPT 4.0.13 / Tarkov 0.16.9 install"
+    },
+    "EscapeFromTarkov_prev": {
+      "absolute_root": "D:\\Games\\EscapeFromTarkov_prev\\EscapeFromTarkov",
+      "notes": "Prior SPT 4.0.5 near-stock install (if present)"
+    }
+  },
+  "path_separator": "/",
+  "version_folder_pattern": "v{NNN}_{yyyyMMdd}_{HHmmss}"
+}

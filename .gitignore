@@ -1,0 +1,3 @@
+# Local scratch only — versioned configs must be tracked
+*.tmp
+Thumbs.db
