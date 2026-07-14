@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "version_id": "v001_20260714_102540",
+  "timestamp_local": "2026-07-14T10:25:40",
+  "install": "EscapeFromTarkov",
+  "relative_path": "BepInEx/config/com.mpstark.dynamicmaps.cfg",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\BepInEx\\config\\com.mpstark.dynamicmaps.cfg",
+  "change_summary": "baseline DynamicMaps marker colors/toggles",
+  "restored_from": null
+}
