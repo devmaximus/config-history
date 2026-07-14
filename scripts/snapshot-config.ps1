@@ -63,9 +63,9 @@ if (-not (Test-Path -LiteralPath $SourceFile)) {
 $existing = @(Get-ChildItem -Path $versionsDir -Directory -ErrorAction SilentlyContinue |
     Where-Object { $_.Name -match '^v(\d+)_' } |
     ForEach-Object { [int]($_.Name -replace '^v(\d+)_.*', '$1') })
-$nextNum = if ($existing.Count -eq 0) { 1 } else { ($existing | Measure-Object -Maximum).Maximum + 1 }
+$nextNum = if ($existing.Count -eq 0) { 1 } else { [int](($existing | Measure-Object -Maximum).Maximum) + 1 }
 $ts = Get-Date
-$versionId = ("v{0:D3}_{1}" -f $nextNum, $ts.ToString("yyyyMMdd_HHmmss"))
+$versionId = "v{0}_{1}" -f $nextNum.ToString("000"), $ts.ToString("yyyyMMdd_HHmmss")
 $destDir = Join-Path $versionsDir $versionId
 New-Item -ItemType Directory -Force -Path $destDir | Out-Null
 
