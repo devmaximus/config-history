@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "version_id": "v003_20260714_112930",
+  "timestamp_local": "2026-07-14T11:29:30",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "post: added pmcs.pressure balanced defaults",
+  "restored_from": null
+}
