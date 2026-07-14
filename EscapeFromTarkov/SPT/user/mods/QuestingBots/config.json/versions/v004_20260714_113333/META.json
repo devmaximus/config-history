@@ -1,0 +1,10 @@
+{
+  "version": 4,
+  "version_id": "v004_20260714_113333",
+  "timestamp_local": "2026-07-14T11:33:33",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "pre: max_group_size 2->4",
+  "restored_from": null
+}
