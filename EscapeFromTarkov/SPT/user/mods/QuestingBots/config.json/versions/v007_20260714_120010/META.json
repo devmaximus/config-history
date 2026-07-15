@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "version_id": "v007_20260714_120010",
+  "timestamp_local": "2026-07-14T12:00:10",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "fix: add required labyrinth_quests for QB 0.11 deserialize",
+  "restored_from": null
+}

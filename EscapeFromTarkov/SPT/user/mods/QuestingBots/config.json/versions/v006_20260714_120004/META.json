@@ -1,0 +1,10 @@
+{
+  "version": 6,
+  "version_id": "v006_20260714_120004",
+  "timestamp_local": "2026-07-14T12:00:04",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "pre-fix: missing labyrinth_quests crashed server",
+  "restored_from": null
+}

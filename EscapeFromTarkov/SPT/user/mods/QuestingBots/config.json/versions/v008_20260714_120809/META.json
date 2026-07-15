@@ -1,0 +1,10 @@
+{
+  "version": 8,
+  "version_id": "v008_20260714_120809",
+  "timestamp_local": "2026-07-14T12:08:09",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "sync required keys: labyrinth_quests + pscav labyrinth distances + pressure",
+  "restored_from": null
+}

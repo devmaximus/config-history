@@ -1,0 +1,10 @@
+{
+  "version": 9,
+  "version_id": "v009_20260714_120828",
+  "timestamp_local": "2026-07-14T12:08:28",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "fix live pmcs labyrinth distance required keys",
+  "restored_from": null
+}
