@@ -1,0 +1,10 @@
+{
+  "version": 11,
+  "version_id": "v011_20260714_181241",
+  "timestamp_local": "2026-07-14T18:12:41",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "pre: hard lag cut disable pscav quest + lower load",
+  "restored_from": null
+}

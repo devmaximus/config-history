@@ -1,0 +1,10 @@
+{
+  "version": 12,
+  "version_id": "v012_20260714_181436",
+  "timestamp_local": "2026-07-14T18:14:36",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "pre: restore PMC pressure floor after lag cuts",
+  "restored_from": null
+}

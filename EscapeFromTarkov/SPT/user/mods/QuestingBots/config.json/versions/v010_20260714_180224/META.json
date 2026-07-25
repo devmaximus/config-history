@@ -1,0 +1,10 @@
+{
+  "version": 10,
+  "version_id": "v010_20260714_180224",
+  "timestamp_local": "2026-07-14T18:02:24",
+  "install": "EscapeFromTarkov",
+  "relative_path": "SPT/user/mods/QuestingBots/config.json",
+  "source_absolute": "D:\\Games\\EscapeFromTarkov\\SPT\\user\\mods\\QuestingBots\\config.json",
+  "change_summary": "pre: lag cut pscav fraction + alive caps",
+  "restored_from": null
+}
