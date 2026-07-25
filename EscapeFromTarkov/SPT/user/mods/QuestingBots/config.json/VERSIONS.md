@@ -14,3 +14,6 @@
 | v7 | `v007_20260714_120010` | 2026-07-14 12:00:10 | fix: add required labyrinth_quests for QB 0.11 deserialize |
 | v8 | `v008_20260714_120809` | 2026-07-14 12:08:09 | sync required keys: labyrinth_quests + pscav labyrinth distances + pressure |
 | v9 | `v009_20260714_120828` | 2026-07-14 12:08:28 | fix live pmcs labyrinth distance required keys |
+| v10 | `v010_20260714_180224` | 2026-07-14 18:02:24 | pre: lag cut pscav fraction + alive caps |
+| v11 | `v011_20260714_181241` | 2026-07-14 18:12:41 | pre: hard lag cut disable pscav quest + lower load |
+| v12 | `v012_20260714_181436` | 2026-07-14 18:14:36 | pre: restore PMC pressure floor after lag cuts |
