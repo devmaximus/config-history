@@ -70,6 +70,15 @@ pwsh -File d:\Work\local\Test\config-history\scripts\snapshot-config.ps1 `
   -Commit
 ```
 
+## Tracked configs
+
+| Config | Versions | What's tracked |
+|--------|----------|---------------|
+| QuestingBots `config.json` | v001–v012 | PMC pressure tuning, PScav load, max_group_size |
+| QuestingBots `com.danw.questingbots.cfg` | v001 | BepInEx client baseline |
+| DynamicMaps `com.mpstark.dynamicmaps.cfg` | v001 | BepInEx client baseline |
+| `pmc.json` | v001–v002 | SPT PMC config snapshots |
+
 ## Git
 
-This folder is its **own** git repository (workspace root is not). Do not push unless asked.
+This folder is its **own** git repository.
