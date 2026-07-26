@@ -120,16 +120,6 @@ WHAT:
  - [$relativeNorm] snapshot $versionId
  - [VERSIONS.md] append v$nextNum
 IMPACT: Workspace history only; live game file unchanged by this commit
-
----
-AI-Assisted: Yes
-Model: Cursor Grok 4.5
-IDE: Cursor
-Time Investment:
- - AI Time: 1 min
- - Human Time: 0 min
- - Total: 1 min
-Tokens: n/a
 "@
         git commit -m $body
         git status -sb
